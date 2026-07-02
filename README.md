@@ -1,160 +1,194 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5821F,100:C1272D&height=180&section=header&text=Meet%20Mehta&fontSize=60&fontAlignY=38&animation=fadeIn&fontColor=ffffff&desc=Senior%20Mobile%20App%20Developer&descSize=20&descAlignY=60" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:F5821F,100:C1272D&height=190&section=header&text=Meet%20Mehta&fontSize=55&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=I%20build%20apps%20that%20talk%20in%20real-time%20%E2%80%94%20calls,%20chat,%20payments&descSize=17&descAlignY=65" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F5821F&center=true&vCenter=true&width=650&lines=Flutter+%26+Mobile+App+Developer;Android+%7C+iOS+%7C+Cross-Platform+Expert;Real-Time+VoIP+%7C+ZegoCloud+%26+Ably;eKYC+%7C+Biometric+%7C+Telecom+Solutions;4%2B+Years+%7C+14%2B+Apps+%7C+5+Countries" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=800&color=F5821F&center=true&vCenter=true&width=700&lines=Mobile+App+Developer+%E2%80%94+Flutter+%26+Android;Real-Time+Systems%3A+VoIP+Calls+%C2%B7+Live+Chat;200K%2B+Users+%C2%B7+14%2B+Apps+%C2%B7+Live+in+5+Countries;Sole+Developer+%E2%80%94+Design+to+Deployment" alt="Typing Animation" />
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="mailto:iameetmehta@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-iameetmehta-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://linkedin.com/in/iameetmehta">
-    <img src="https://img.shields.io/badge/LinkedIn-iameetmehta-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://github.com/iameetmehta">
-    <img src="https://img.shields.io/badge/GitHub-iameetmehta-181717?style=flat-square&logo=github&logoColor=white"/>
-  </a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=iameetmehta&color=F5821F&style=flat-square&label=Profile+Views"/>
+  <a href="mailto:iameetmehta@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/iameetmehta"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.starstell"><img src="https://img.shields.io/badge/My_Live_Apps-F5821F?style=for-the-badge&logo=googleplay&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=iameetmehta&color=C1272D&style=for-the-badge&label=Visitors"/>
+</div>
+
+<br/>
+
+<div align="center">
+
+| 🗓️ **4+ Years** | 📱 **14+ Apps Shipped** | ⬇️ **300K+ Downloads** | 🌍 **Live in 5 Countries** | 🧑‍💻 **Sole Developer** |
+|:---:|:---:|:---:|:---:|:---:|
+
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 Who Am I
 
 ```dart
-class MeetMehta extends SeniorDeveloper {
+sealed class Developer {}
 
-  final String role     = "Senior Mobile App Developer";
-  final String location = "Delhi NCR, India · Remote Available";
-  final String focus    = "Flutter · Android · iOS · Cross-Platform";
+class MeetMehta extends Developer {
+  final role      = 'Mobile App Developer — Flutter & Android (Kotlin)';
+  final superPower = 'Ships complete apps solo: UI → Code → Test → Store Release';
 
-  final Map<String, dynamic> expertise = {
-    "real_time"    : ["ZegoCloud Express", "Ably", "Pusher", "VoIP", "WebRTC"],
-    "architecture" : ["Clean Architecture", "MVVM", "Riverpod", "BLoC", "GetX"],
-    "domains"      : ["Telecom", "Astrology", "eKYC", "FinTech", "ERP", "AgriTech", "eCommerce"],
-    "markets"      : ["India", "Mauritius", "Trinidad & Tobago", "Solomon Islands", "Nauru"],
-    "deployment"   : ["Play Store", "App Store", "CI/CD", "ProGuard", "App Bundle"],
-  };
+  final realTime  = ['ZegoCloud Express (VoIP)', 'Ably (Live Chat)', 'FCM', 'Pusher'];
+  final mobile    = ['Flutter · Dart · Riverpod', 'Kotlin · Jetpack Compose · MVVM'];
+  final payments  = ['Razorpay', 'Stripe', 'PayPal'];
 
-  final bool availableForFreelance = true;
+  final shippedIn = ['🇮🇳 India', '🇲🇺 Mauritius', '🇸🇧 Solomon Islands', '🇳🇷 Nauru', '🇹🇹 Trinidad & Tobago'];
 
+  bool get availableForWork => true;
 }
 ```
 
 ---
 
-## 🏆 At a Glance
+## 🚀 Featured Projects — What Problem Each One Solves
+
+### ⭐ StarsTell — Astrology Consultation Platform &nbsp; `200K+ Downloads`
+[![Play Store](https://img.shields.io/badge/Play_Store-User_App-F5821F?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.starstell)
+[![Play Store](https://img.shields.io/badge/Play_Store-Astrologer_App-C1272D?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.astrologer.starstell)
+
+> **Use case:** A user anywhere in India opens the app, sees which astrologers are online, and starts a **live voice call or chat within seconds** — pays per minute from an in-app wallet.
+
+**What I built (solo):** Two full apps (User + Astrologer). Real-time VoIP with ZegoCloud Express — custom call UI, live billing timer, auto-disconnect, reconnection. Live chat on Ably — typing indicators, presence, offline message queue. Razorpay/PayPal wallet. Crash rate cut **40%**, engagement up **25%**.
+
+`Flutter` `Riverpod` `ZegoCloud Express` `Ably` `Razorpay` `Firebase` `Mixpanel` `CleverTap`
+
+<details>
+<summary>🔍 <b>Peek inside: Real-time call architecture I designed</b></summary>
+
+```mermaid
+sequenceDiagram
+    participant U as User App
+    participant S as Server
+    participant Z as ZegoCloud
+    participant A as Astrologer App
+    U->>S: Request call (check balance)
+    S->>A: FCM push — incoming call banner
+    A->>Z: Join room
+    U->>Z: Join room
+    Z-->>U: Audio stream connected
+    Note over U,A: Wall-clock billing timer starts
+    A->>Z: Custom command: CALL_END_MANUAL
+    Z-->>U: Hang-up signal
+    U->>S: Update call status → Review screen
+```
+</details>
+
+---
+
+### 🛡️ Chili eKYC — Digital SIM Verification (Mauritius) &nbsp; `10K+ Downloads`
+[![Play Store](https://img.shields.io/badge/Play_Store-3DDC84?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.chili.ekyc)
+[![App Store](https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/app/chili-ekyc/id6480441555)
+
+> **Use case:** A customer buys a new SIM without visiting a store — **scans their ID (OCR auto-fills the form), takes a liveness-checked selfie, signs digitally** — verified in minutes.
+
+`Flutter` `OCR` `Selfie Liveness` `Digital Signature` `REST APIs`
+
+---
+
+### 📡 BMobile Selfcare + eKYC — Telecom Suite (Solomon Islands)
+> **Use case:** Prepaid customers check balance, top-up, and activate plans with **Stripe payments** — plus a full eKYC app for new SIM activation. **Designed A-to-Z by me: wireframes → design system → code → store.**
+
+`Flutter` `Stripe` `OCR` `Liveness` `REST APIs` `Firebase`
+
+---
+
+### 🔍 LookOver — Offline-First Quality Inspection &nbsp; `1K+ Downloads`
+[![Play Store](https://img.shields.io/badge/Play_Store-3DDC84?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.diracerp.lookover)
+[![App Store](https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/app/lookover/id6451142647)
+
+> **Use case:** Factory inspectors work in warehouses with **zero internet** — app stores everything in local Sqflite DB with image annotation, syncs when back online.
+
+`Flutter` `Sqflite` `Offline-First` `Image Edit/Crop`
+
+---
+
+### 💕 Maangal.com — Community Matrimonial &nbsp; `100K+ Downloads` &nbsp;·&nbsp; 🌾 **Agri-Reach** — AgriTech &nbsp;·&nbsp; 📱 **My Neotel** — Telecom (Nauru)
+
+[More on my resume →](https://linkedin.com/in/iameetmehta)
+
+---
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,androidstudio,firebase,figma,git,github,postman,docker,gradle&perline=12" />
+</div>
+
+<br/>
 
 <div align="center">
 
-| 📅 Experience | 📱 Apps Delivered | ⬇️ Downloads | 🌍 Countries |
-|:---:|:---:|:---:|:---:|
-| **4+ Years** | **14+ Apps** | **300K+** | **5** |
+![ZegoCloud](https://img.shields.io/badge/ZegoCloud_VoIP-1E73BE?style=for-the-badge)
+![Ably](https://img.shields.io/badge/Ably_Realtime-FF5416?style=for-the-badge)
+![Riverpod](https://img.shields.io/badge/Riverpod-00B4AB?style=for-the-badge)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-1A1A2E?style=for-the-badge)
+![Razorpay](https://img.shields.io/badge/Razorpay-3395FF?style=for-the-badge&logo=razorpay&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+![MVVM](https://img.shields.io/badge/MVVM-563D7C?style=for-the-badge)
 
 </div>
 
 ---
 
-## 🛠️ Tech Stack
+## 💼 Journey
 
-**Mobile & Languages**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
-
-**Real-Time & Backend**
-
-![ZegoCloud](https://img.shields.io/badge/ZegoCloud-1E73BE?style=flat-square&logoColor=white)
-![Ably](https://img.shields.io/badge/Ably-FF5416?style=flat-square&logoColor=white)
-![Pusher](https://img.shields.io/badge/Pusher-300D4F?style=flat-square&logo=pusher&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&logoColor=white)
-
-**State & Architecture**
-
-![Riverpod](https://img.shields.io/badge/Riverpod-00B4AB?style=flat-square&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-1A1A2E?style=flat-square&logoColor=white)
-![MVVM](https://img.shields.io/badge/MVVM-563D7C?style=flat-square&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-
-**Payments & Analytics**
-
-![Razorpay](https://img.shields.io/badge/Razorpay-3395FF?style=flat-square&logo=razorpay&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![PayPal](https://img.shields.io/badge/PayPal-003087?style=flat-square&logo=paypal&logoColor=white)
-![Mixpanel](https://img.shields.io/badge/Mixpanel-7856FF?style=flat-square&logoColor=white)
-![CleverTap](https://img.shields.io/badge/CleverTap-E8552D?style=flat-square&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-**AI Tools**
-
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-181717?style=flat-square&logo=github&logoColor=white)
-![Claude AI](https://img.shields.io/badge/Claude_AI-F5821F?style=flat-square&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white)
+```
+2023 ─────────────────────────────────────────▶ Present
+ │  🌟 Starstell Astrology — Mobile App Developer
+ │     Two live apps · 200K+ users · Real-time calls & chat · Sole developer
+ │     └─ Telecom projects via World Phone IT (partner) — 8 apps, 5 countries
+ │
+2023 (Jan – Aug)
+ │  🔧 DiracERP — Mobile App Developer
+ │     Offline-first ERP apps · Mentored 3+ juniors · CI/CD
+ │
+2021 ─ 2023
+ │  💡 Mavian Infotech — Flutter & Native Android
+ │     Jetpack Compose + Kotlin · Method Channels · Spotify/Apple Music APIs
+ ▼
+```
 
 ---
 
-## 💼 Experience
-
-**🌟 Starstell Astrology** &nbsp;`Aug 2023 – Present` &nbsp;·&nbsp; *Senior Mobile App Developer*
-> Independently delivered full app lifecycle (UI → Dev → Testing → Deployment) for User & Astrologer apps on Android & iOS. Built real-time voice call system (ZegoCloud Express + Prebuilt) and live chat (Ably + Pusher). Reduced crash rate **40%** · Improved engagement **25%**.
-
-**🌐 World Phone IT Services** &nbsp;`Ongoing Contract` &nbsp;·&nbsp; *Flutter Developer (Contract)*
-> Delivered **6 Android + 2 iOS apps** for international telecom markets. Designed & built complete UI/UX A-to-Z for BMobile Selfcare & eKYC — Document OCR, Selfie Liveness, Digital Signature.
-> Clients: **BMobile (Solomon Islands) · Chili (Mauritius) · Nauru**
-
-**🔧 DiracERP Solution** &nbsp;`Jan 2023 – Aug 2023` &nbsp;·&nbsp; *Mobile App Developer*
-> End-to-end Android & iOS delivery. Mentored **3+ junior developers**, led sprint planning, implemented CI/CD. Pixel-perfect Figma UI (99% accuracy).
-
-**💡 Mavian Infotech** &nbsp;`Dec 2021 – Jan 2023` &nbsp;·&nbsp; *Mobile App Developer*
-> Android apps with Jetpack Compose + Kotlin. Flutter Method Channels for native bridge. Integrated Stripe, PayPal, Spotify OAuth & Apple Music API.
-
----
-
-## 🚀 Featured Projects
-
-| App | Domain | Downloads | Stack |
-|---|---|:---:|---|
-| [⭐ StarsTell Astrology](https://play.google.com/store/apps/details?id=com.starstell) | Astrology · Consultation | **200K+** | Flutter · ZegoCloud · Ably · Razorpay |
-| [💕 Maangal.com](https://play.google.com/store/apps/details?id=com.maangal_maangal.maangal) | Matrimonial · Social | **100K+** | Flutter · Firebase |
-| [🛡️ Chili eKYC](https://play.google.com/store/apps/details?id=com.chili.ekyc) | Telecom · eKYC · Biometric | **10K+** | Flutter · Liveness · OCR |
-| [📡 BMobile Selfcare](https://play.google.com/store/apps/details?id=com.neotel) | Telecom · FinTech | **Live** | Flutter · Stripe · REST APIs |
-| [🔍 LookOver](https://play.google.com/store/apps/details?id=com.diracerp.lookover) | ERP · Quality Inspection | **Live** | Flutter · Sqflite · Offline-First |
-| [🌾 Agri Reach](https://play.google.com/store/apps/details?id=com.project.agrireach) | AgriTech · eCommerce | **1K+** | Flutter · Firebase |
-
----
-
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=iameetmehta&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=F5821F&icon_color=F5821F" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iameetmehta&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F5821F" />
+  <img src="https://github-profile-trophy.vercel.app/?username=iameetmehta&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=iameetmehta&theme=tokyonight&hide_border=true&background=0D1117&ring=F5821F&fire=C1272D&currStreakLabel=F5821F" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=iameetmehta&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=F5821F&icon_color=C1272D" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iameetmehta&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F5821F" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=iameetmehta&theme=radical&hide_border=true&background=0D1117&ring=F5821F&fire=C1272D&currStreakLabel=F5821F" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/iameetmehta/iameetmehta/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </div>
 
 ---
 
-<!-- SEO Keywords: Flutter Developer Delhi, Mobile App Developer India, Android iOS Developer, Flutter Freelancer, Cross-Platform Developer, ZegoCloud Integration, Ably Real-Time, eKYC App Developer, Telecom App Flutter, Riverpod Flutter, Clean Architecture Flutter, Flutter Developer for Hire, Remote Flutter Developer, Flutter Kotlin Java Developer, VoIP Flutter, Biometric App Developer, FinTech Mobile Developer, Flutter Consultant India -->
+<div align="center">
+
+### 💬 Open to Flutter & Android roles · Freelance · Remote
+
+<a href="mailto:iameetmehta@gmail.com"><img src="https://img.shields.io/badge/Let's_Talk-iameetmehta@gmail.com-F5821F?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+</div>
+
+<!-- SEO: Flutter Developer Delhi, Mobile App Developer India, Android Kotlin Jetpack Compose Developer, Real-Time VoIP Flutter, ZegoCloud Ably Integration, eKYC Biometric App Developer, Riverpod Clean Architecture, Remote Flutter Developer for Hire -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C1272D,100:F5821F&height=120&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:C1272D,100:F5821F&height=100&section=footer" />
 </div>
