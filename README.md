@@ -1,67 +1,30 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:F5821F,100:C1272D&height=190&section=header&text=Amit%20Kumar&fontSize=55&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=I%20build%20apps%20that%20talk%20in%20real-time%20%E2%80%94%20calls,%20chat,%20payments&descSize=17&descAlignY=65" />
-</div>
+<a href="https://iameetmehta.github.io"><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="Amit Kumar, Senior Flutter and Android Developer in Delhi, India. 300K+ downloads, 14 apps, 40% fewer crashes, 5 countries."></picture></a>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=800&color=F5821F&center=true&vCenter=true&width=700&lines=Senior+Flutter+%26+Android+Developer;Real-Time+Systems%3A+VoIP+Calls+%C2%B7+Live+Chat;300K%2B+Downloads+%C2%B7+14%2B+Apps+%C2%B7+Live+in+5+Countries;Sole+Developer+%E2%80%94+Design+to+Deployment" alt="Typing Animation" />
-</div>
+<p align="center">
+  <a href="https://iameetmehta.github.io"><img src="https://img.shields.io/badge/Portfolio-43D9F5?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/iameetmehta"><img src="https://img.shields.io/badge/LinkedIn-0D49B8?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:iameetmehta@gmail.com"><img src="https://img.shields.io/badge/Email-0B234B?style=for-the-badge" alt="Email"/></a>
+</p>
 
-<br/>
+I'm Amit Kumar, a Flutter and Android (Kotlin) developer in Delhi, India. I build eKYC, payment and real-time calling apps for Android and iOS, from the first screen to the store release. Nearly 5 years, 14 apps delivered.
 
-<div align="center">
-  <a href="mailto:iameetmehta@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://iameetmehta.github.io"><img src="https://img.shields.io/badge/Portfolio-0D49B8?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/iameetmehta"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://play.google.com/store/apps/details?id=com.starstell"><img src="https://img.shields.io/badge/My_Live_Apps-F5821F?style=for-the-badge&logo=googleplay&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=iameetmehta&color=C1272D&style=for-the-badge&label=Visitors"/>
-</div>
+**Open to full-time Flutter or Android roles**, remote or Delhi NCR. Freelance work is welcome too.
 
-<br/>
+## Apps I have built
 
-<div align="center">
+<a href="https://play.google.com/store/apps/details?id=com.starstell"><picture><source media="(max-width: 600px)" srcset="assets/starstell-mobile.svg"><img src="assets/starstell.svg" width="100%" alt="StarsTell, astrology user and astrologer apps with voice calls, chat and wallet. 300K+ downloads."></picture></a>
 
-| 🗓️ **Nearly 5 Years** | 📱 **14+ Apps Shipped** | ⬇️ **300K+ Downloads** | 🌍 **Live in 5 Countries** | 🧑‍💻 **Sole Developer** |
-|:---:|:---:|:---:|:---:|:---:|
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.neotel"><img src="assets/neotel.svg" width="410" alt="My Neotel, telecom self-care app for Nauru"/></a>
+  <img src="assets/bottomstreet.svg" width="410" alt="BottomStreet, stock market app, team contribution"/>
+  <img src="assets/ekyc.svg" width="410" alt="eKYC apps for telecom operators in Mauritius and Solomon Islands"/>
+  <a href="https://play.google.com/store/apps/details?id=com.maangal_maangal.maangal"><img src="assets/maangal.svg" width="410" alt="Maangal, matrimonial app, team contribution"/></a>
+</p>
 
-</div>
-
----
-
-## 👨‍💻 Who Am I
-
-```dart
-sealed class Developer {}
-
-class AmitKumar extends Developer {
-  final role      = 'Senior Flutter & Android Developer (Kotlin)';
-  final superPower = 'Ships complete apps solo: UI → Code → Test → Store Release';
-
-  final realTime  = ['ZegoCloud Express (VoIP)', 'Ably (Live Chat)', 'FCM', 'Pusher'];
-  final mobile    = ['Flutter · Dart · Riverpod', 'Kotlin · Jetpack Compose · MVVM'];
-  final payments  = ['Razorpay', 'Stripe', 'PayPal'];
-
-  final shippedIn = ['🇮🇳 India', '🇲🇺 Mauritius', '🇸🇧 Solomon Islands', '🇳🇷 Nauru', '🇹🇹 Trinidad & Tobago'];
-
-  bool get availableForWork => true;
-}
-```
-
----
-
-## 🚀 Featured Projects — What Problem Each One Solves
-
-### ⭐ StarsTell — Astrology Consultation Platform &nbsp; `300K+ Downloads`
-[![Play Store](https://img.shields.io/badge/Play_Store-User_App-F5821F?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.starstell)
-[![Play Store](https://img.shields.io/badge/Play_Store-Astrologer_App-C1272D?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.astrologer.starstell)
-
-> **Use case:** A user anywhere in India opens the app, sees which astrologers are online, and starts a **live voice call or chat within seconds** — pays per minute from an in-app wallet.
-
-**What I built (solo):** Two full apps (User + Astrologer). Real-time VoIP with ZegoCloud Express — custom call UI, live billing timer, auto-disconnect, reconnection. Live chat on Ably — typing indicators, presence, offline message queue. Razorpay/PayPal wallet. Crash rate cut **40%**, engagement up **25%**.
-
-`Flutter` `Riverpod` `ZegoCloud Express` `Ably` `Razorpay` `Firebase` `Mixpanel` `CleverTap`
+On Google Play: [StarsTell user app](https://play.google.com/store/apps/details?id=com.starstell), [StarsTell astrologer app](https://play.google.com/store/apps/details?id=com.astrologer.starstell), [My Neotel](https://play.google.com/store/apps/details?id=com.neotel), [Maangal](https://play.google.com/store/apps/details?id=com.maangal_maangal.maangal)
 
 <details>
-<summary>🔍 <b>Peek inside: Real-time call architecture I designed</b></summary>
+<summary><b>How a live call works in StarsTell</b></summary>
 
 ```mermaid
 sequenceDiagram
@@ -70,126 +33,54 @@ sequenceDiagram
     participant Z as ZegoCloud
     participant A as Astrologer App
     U->>S: Request call (check balance)
-    S->>A: FCM push — incoming call banner
+    S->>A: FCM push, incoming call banner
     A->>Z: Join room
     U->>Z: Join room
     Z-->>U: Audio stream connected
     Note over U,A: Wall-clock billing timer starts
     A->>Z: Custom command: CALL_END_MANUAL
     Z-->>U: Hang-up signal
-    U->>S: Update call status → Review screen
+    U->>S: Update call status, open review screen
 ```
 </details>
 
----
+<details>
+<summary><b>More apps</b></summary>
 
-### 🛡️ Chili eKYC — Digital SIM Verification (Mauritius) &nbsp; `10K+ Downloads`
+- **LookOver**: quality inspection app for factories. Works without internet, stores data and marked-up photos in Sqflite, and syncs later.
+- **BMobile Selfcare**: balance, top-ups and plans for prepaid customers in Solomon Islands, paid with Stripe.
+- **Agri-Reach**: AgriTech app.
+</details>
 
+## Skills
 
+<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,firebase,git,figma,postman&perline=8" alt="Flutter, Dart, Kotlin, Android Studio, Firebase, Git, Figma, Postman"/>
 
-> **Use case:** A customer buys a new SIM without visiting a store — **scans their ID (OCR auto-fills the form), takes a liveness-checked selfie, signs digitally** — verified in minutes.
+| Area | Tools |
+|:--|:--|
+| **Flutter** | Flutter, Dart, Riverpod, BLoC / Cubit, Provider, GetX, Platform Channels |
+| **Android** | Kotlin, Jetpack Compose, Coroutines, Flow, Hilt, Room, WorkManager, Retrofit |
+| **Calls and chat** | ZegoCloud, Ably, Agora, Pusher, WebSockets, FCM |
+| **Payments** | Razorpay, Stripe, PayPal, wallets, in-app purchases |
+| **Architecture** | Clean Architecture, MVVM, offline-first, unit, widget and integration tests |
+| **Release and quality** | Play Store, App Store, CI/CD, Crashlytics, Sentry, Mixpanel, CleverTap |
 
-`Flutter` `OCR` `Selfie Liveness` `Digital Signature` `REST APIs`
+## Experience
 
----
+<picture><source media="(max-width: 600px)" srcset="assets/experience-mobile.svg"><img src="assets/experience.svg" width="100%" alt="Experience timeline from 2021 to 2026. The same details are in the text version below."></picture>
 
-### 📡 BMobile Selfcare + eKYC — Telecom Suite (Solomon Islands)
-> **Use case:** Prepaid customers check balance, top-up, and activate plans with **Stripe payments** — plus a full eKYC app for new SIM activation. **Designed A-to-Z by me: wireframes → design system → code → store.**
+<details>
+<summary><b>Experience as text</b></summary>
 
-`Flutter` `Stripe` `OCR` `Liveness` `REST APIs` `Firebase`
+| When | Role | What I did |
+|:--|:--|:--|
+| **Aug 2023 to Oct 2026** | Senior Mobile App Developer<br/>Astrology & Telecom Company | Only mobile developer in a 3-person tech team. Two astrology apps, plus 8 telecom apps across 4 countries. |
+| **Jan 2023 to Aug 2023** | Mobile App Developer<br/>Handicraft ERP Company | Offline quality inspection app, CI/CD for Play Store releases, mentored 3 juniors. |
+| **Dec 2021 to Jan 2023** | Mobile Application Developer<br/>School ERP Company | Native Android with Kotlin, Jetpack Compose and MVVM. Stripe, PayPal, Spotify and Apple Music integrations. |
+</details>
 
----
+## Contact
 
-### 🔍 LookOver — Offline-First Quality Inspection &nbsp; `1K+ Downloads`
+<a href="mailto:iameetmehta@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/contact-mobile.svg"><img src="assets/contact.svg" width="100%" alt="Need a mobile developer who ships? Email iameetmehta@gmail.com"></picture></a>
 
-
-
-> **Use case:** Factory inspectors work in warehouses with **zero internet** — app stores everything in local Sqflite DB with image annotation, syncs when back online.
-
-`Flutter` `Sqflite` `Offline-First` `Image Edit/Crop`
-
----
-
-### 💕 Maangal.com — Community Matrimonial &nbsp; `100K+ Downloads` &nbsp;·&nbsp; 🌾 **Agri-Reach** — AgriTech &nbsp;·&nbsp; 📱 **My Neotel** — Telecom (Nauru)
-
-[See my portfolio →](https://iameetmehta.github.io)
-
----
-
-## 🛠️ Tech Arsenal
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,androidstudio,firebase,figma,git,github,postman,docker,gradle&perline=12" />
-</div>
-
-<br/>
-
-<div align="center">
-
-![ZegoCloud](https://img.shields.io/badge/ZegoCloud_VoIP-1E73BE?style=for-the-badge)
-![Ably](https://img.shields.io/badge/Ably_Realtime-FF5416?style=for-the-badge)
-![Riverpod](https://img.shields.io/badge/Riverpod-00B4AB?style=for-the-badge)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-1A1A2E?style=for-the-badge)
-![Razorpay](https://img.shields.io/badge/Razorpay-3395FF?style=for-the-badge&logo=razorpay&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![MVVM](https://img.shields.io/badge/MVVM-563D7C?style=for-the-badge)
-
-</div>
-
----
-
-## 💼 Journey
-
-```
-2023 ─────────────────────────────────────────▶ Oct 2026
- │  🌟 Astrology & Telecom Company — Senior Mobile App Developer
- │     Two live apps · 300K+ downloads · Real-time calls & chat · Sole developer
- │     └─ Telecom projects — 8 apps, 4 countries
- │
-2023 (Jan – Aug)
- │  🔧 Handicraft ERP Company — Mobile App Developer
- │     Offline-first ERP apps · Mentored 3+ juniors · CI/CD
- │
-2021 ─ 2023
- │  💡 School ERP Company — Flutter & Native Android
- │     Jetpack Compose + Kotlin · Method Channels · Spotify/Apple Music APIs
- ▼
-```
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=iameetmehta&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8" />
-</div>
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=iameetmehta&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=F5821F&icon_color=C1272D" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iameetmehta&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F5821F" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=iameetmehta&theme=radical&hide_border=true&background=0D1117&ring=F5821F&fire=C1272D&currStreakLabel=F5821F" />
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/iameetmehta/iameetmehta/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
-
----
-
-<div align="center">
-
-### 💬 Open to Flutter & Android roles · Freelance · Remote
-
-<a href="mailto:iameetmehta@gmail.com"><img src="https://img.shields.io/badge/Let's_Talk-iameetmehta@gmail.com-F5821F?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-</div>
-
-<!-- SEO: Flutter Developer Delhi, Mobile App Developer India, Android Kotlin Jetpack Compose Developer, Real-Time VoIP Flutter, ZegoCloud Ably Integration, eKYC Biometric App Developer, Riverpod Clean Architecture, Remote Flutter Developer for Hire -->
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:C1272D,100:F5821F&height=100&section=footer" />
-</div>
+Email [iameetmehta@gmail.com](mailto:iameetmehta@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/iameetmehta).
