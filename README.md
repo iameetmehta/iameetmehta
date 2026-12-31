@@ -1,15 +1,16 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:F5821F,100:C1272D&height=190&section=header&text=Meet%20Mehta&fontSize=55&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=I%20build%20apps%20that%20talk%20in%20real-time%20%E2%80%94%20calls,%20chat,%20payments&descSize=17&descAlignY=65" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:F5821F,100:C1272D&height=190&section=header&text=Amit%20Kumar&fontSize=55&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=I%20build%20apps%20that%20talk%20in%20real-time%20%E2%80%94%20calls,%20chat,%20payments&descSize=17&descAlignY=65" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=800&color=F5821F&center=true&vCenter=true&width=700&lines=Mobile+App+Developer+%E2%80%94+Flutter+%26+Android;Real-Time+Systems%3A+VoIP+Calls+%C2%B7+Live+Chat;200K%2B+Users+%C2%B7+14%2B+Apps+%C2%B7+Live+in+5+Countries;Sole+Developer+%E2%80%94+Design+to+Deployment" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=800&color=F5821F&center=true&vCenter=true&width=700&lines=Senior+Flutter+%26+Android+Developer;Real-Time+Systems%3A+VoIP+Calls+%C2%B7+Live+Chat;300K%2B+Downloads+%C2%B7+14%2B+Apps+%C2%B7+Live+in+5+Countries;Sole+Developer+%E2%80%94+Design+to+Deployment" alt="Typing Animation" />
 </div>
 
 <br/>
 
 <div align="center">
   <a href="mailto:iameetmehta@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://iameetmehta.github.io"><img src="https://img.shields.io/badge/Portfolio-0D49B8?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="https://linkedin.com/in/iameetmehta"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://play.google.com/store/apps/details?id=com.starstell"><img src="https://img.shields.io/badge/My_Live_Apps-F5821F?style=for-the-badge&logo=googleplay&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=iameetmehta&color=C1272D&style=for-the-badge&label=Visitors"/>
@@ -19,7 +20,7 @@
 
 <div align="center">
 
-| 🗓️ **4+ Years** | 📱 **14+ Apps Shipped** | ⬇️ **300K+ Downloads** | 🌍 **Live in 5 Countries** | 🧑‍💻 **Sole Developer** |
+| 🗓️ **Nearly 5 Years** | 📱 **14+ Apps Shipped** | ⬇️ **300K+ Downloads** | 🌍 **Live in 5 Countries** | 🧑‍💻 **Sole Developer** |
 |:---:|:---:|:---:|:---:|:---:|
 
 </div>
@@ -31,8 +32,8 @@
 ```dart
 sealed class Developer {}
 
-class MeetMehta extends Developer {
-  final role      = 'Mobile App Developer — Flutter & Android (Kotlin)';
+class AmitKumar extends Developer {
+  final role      = 'Senior Flutter & Android Developer (Kotlin)';
   final superPower = 'Ships complete apps solo: UI → Code → Test → Store Release';
 
   final realTime  = ['ZegoCloud Express (VoIP)', 'Ably (Live Chat)', 'FCM', 'Pusher'];
@@ -49,7 +50,7 @@ class MeetMehta extends Developer {
 
 ## 🚀 Featured Projects — What Problem Each One Solves
 
-### ⭐ StarsTell — Astrology Consultation Platform &nbsp; `200K+ Downloads`
+### ⭐ StarsTell — Astrology Consultation Platform &nbsp; `300K+ Downloads`
 [![Play Store](https://img.shields.io/badge/Play_Store-User_App-F5821F?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.starstell)
 [![Play Store](https://img.shields.io/badge/Play_Store-Astrologer_App-C1272D?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.astrologer.starstell)
 
@@ -83,8 +84,8 @@ sequenceDiagram
 ---
 
 ### 🛡️ Chili eKYC — Digital SIM Verification (Mauritius) &nbsp; `10K+ Downloads`
-[![Play Store](https://img.shields.io/badge/Play_Store-3DDC84?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.chili.ekyc)
-[![App Store](https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/app/chili-ekyc/id6480441555)
+
+
 
 > **Use case:** A customer buys a new SIM without visiting a store — **scans their ID (OCR auto-fills the form), takes a liveness-checked selfie, signs digitally** — verified in minutes.
 
@@ -100,8 +101,8 @@ sequenceDiagram
 ---
 
 ### 🔍 LookOver — Offline-First Quality Inspection &nbsp; `1K+ Downloads`
-[![Play Store](https://img.shields.io/badge/Play_Store-3DDC84?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.diracerp.lookover)
-[![App Store](https://img.shields.io/badge/App_Store-000000?style=flat-square&logo=apple&logoColor=white)](https://apps.apple.com/us/app/lookover/id6451142647)
+
+
 
 > **Use case:** Factory inspectors work in warehouses with **zero internet** — app stores everything in local Sqflite DB with image annotation, syncs when back online.
 
@@ -111,7 +112,7 @@ sequenceDiagram
 
 ### 💕 Maangal.com — Community Matrimonial &nbsp; `100K+ Downloads` &nbsp;·&nbsp; 🌾 **Agri-Reach** — AgriTech &nbsp;·&nbsp; 📱 **My Neotel** — Telecom (Nauru)
 
-[More on my resume →](https://linkedin.com/in/iameetmehta)
+[See my portfolio →](https://iameetmehta.github.io)
 
 ---
 
@@ -141,17 +142,17 @@ sequenceDiagram
 ## 💼 Journey
 
 ```
-2023 ─────────────────────────────────────────▶ Present
- │  🌟 Starstell Astrology — Mobile App Developer
- │     Two live apps · 200K+ users · Real-time calls & chat · Sole developer
- │     └─ Telecom projects via World Phone IT (partner) — 8 apps, 5 countries
+2023 ─────────────────────────────────────────▶ Oct 2026
+ │  🌟 Astrology & Telecom Company — Senior Mobile App Developer
+ │     Two live apps · 300K+ downloads · Real-time calls & chat · Sole developer
+ │     └─ Telecom projects — 8 apps, 4 countries
  │
 2023 (Jan – Aug)
- │  🔧 DiracERP — Mobile App Developer
+ │  🔧 Handicraft ERP Company — Mobile App Developer
  │     Offline-first ERP apps · Mentored 3+ juniors · CI/CD
  │
 2021 ─ 2023
- │  💡 Mavian Infotech — Flutter & Native Android
+ │  💡 School ERP Company — Flutter & Native Android
  │     Jetpack Compose + Kotlin · Method Channels · Spotify/Apple Music APIs
  ▼
 ```
